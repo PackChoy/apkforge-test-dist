@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "storeName": "ApkForge",
+  "updatedAt": "2026-12-20T00:00:00Z",
+  "apps": [
+    {
+      "packageName": "com.apkforge.demo",
+      "name": "ApkForge Demo",
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "minSdk": 26,
+      "summary": "Harmless sample app with a persistent counter for testing ApkForge installs and updates.",
+      "description": "ApkForge Demo v1.0.0 displays a welcome message, its current version, and a persistent counter stored locally so data preservation can be verified during future updates.",
+      "developer": "ApkForge",
+      "category": "Utilities",
+      "featured": true,
+      "releaseDate": "2026-12-19",
+      "changelog": "Initial v1.0.0 release (package com.apkforge.demo).",
+      "iconUrl": "",
+      "screenshots": [],
+      "apkUrl": "https://github.com/PackChoy/apkforge-test-dist/releases/download/stage4-test/ApkForgeDemo-1.0.0.apk",
+      "fileSizeBytes": 9454335,
+      "sha256": "3cb5d651c06ca037d841ffb0397eb1886bff363605c486d18ffc7fc4871cb1f0"
+    }
+  ]
+}
